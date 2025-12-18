@@ -1,0 +1,30 @@
+body{
+  margin: 0;
+  min-height: 100vh;          
+  display: flex;              
+  justify-content: center;   
+  align-items: center;       
+  flex-direction: column;
+  background:linear-gradient(90deg,rgb(82, 82, 236),rgb(236, 79, 79));
+}
+
+.card{
+  width: 50%;
+  padding: 70px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  border-radius: 8px;
+  background:bisque;
+
+  display: flex;             
+  flex-direction: column;    
+}
+
+.card:hover{
+  transform: translateX(5px);
+}
+img{
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;    
+ background-repeat:none;     
+}
